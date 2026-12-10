@@ -1,0 +1,30 @@
+# Older source copies
+/archive/
+
+# Compiled Java files and build output
+*.class
+/out/
+/bin/
+/build/
+/target/
+
+# Local IDE settings
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Generated Java modernization tooling
+/.github/modernize/.runtime/
+
+# Saved games (keep the folder itself)
+/saved/*
+!/saved/.gitkeep
+
+# Operating system files
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
