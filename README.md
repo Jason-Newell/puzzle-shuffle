@@ -1,6 +1,6 @@
 # Puzzle Shuffle
 
-This was my first Java project of any significance, built for a college course back in 2022.  It seems small now, but I remember being so proud of the work I put into it back then.  And rightfully so...  building it pushed my understanding of Java well beyond what we'd covered in the course.  For that, it will always have a special place in my heart.
+Puzzle Shuffle is a sliding tile puzzle game. It was my first Java project of any significance, built for a college course back in 2022.  It seems small now, but I remember being so proud of the work I put into it back then.  And rightfully so...  building it pushed my understanding of Java well beyond what we'd covered in the course.  For that, it will always have a special place in my heart.
 
 **Some takeaways**
 I'm going off memory here, but here are some concepts/practices I think really stuck after this project:
