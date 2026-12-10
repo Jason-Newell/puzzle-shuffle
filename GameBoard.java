@@ -281,7 +281,7 @@ public class GameBoard extends JPanel {
 
                 if (x == emptyPic.getX() && y == emptyPic.getY()) {
                     ((Timer) e.getSource()).stop();
-                    System.out.println("Timer stopped"); // just making sure it stops
+                    
                     lpBoardRoot.remove(emptyPic);
                     lpBoardRoot.remove(tilePic);
                 }
@@ -389,7 +389,7 @@ public class GameBoard extends JPanel {
                 solution.setOpacity(1f - alpha);
                 if (snippet.getOpacity() == 0f && solution.getOpacity() == 1f) {
                     ((Timer) e.getSource()).stop();
-                    System.out.println("Timer stopped"); // just making sure it stops
+                    
                     JOptionPane.showMessageDialog(null, "You win!");
                 }
             }
