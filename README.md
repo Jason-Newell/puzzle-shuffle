@@ -2,6 +2,14 @@
 
 This was my first Java project of any significance, built for a college course back in 2022.  It seems small now, but I remember being so proud of the work I put into it back then.  And rightfully so...  building it pushed my understanding of Java well beyond what we'd covered in the course.  For that, it will always have a special place in my heart.
 
+**Some takeaways**
+I'm going off memory here, but here are some concepts/practices I think really stuck after this project:
+- **Learning to create my own components.**  Changing an image's opacity sounded simple, especially coming from JavaScript.  Figuring it out in Swing led me to write a custom image component (my first!).  That's when I first felt like Java was allowing me to "peek under the hood" and my mind opened up to the possibilites.
+- **Getting comfortable with the Java documentation.**  I spent less time searching Stack Overflow (does anyone still remember it?) and more time in the Oracle Java Documentation.  I became better at reading it, understanding how the pieces fit together, and applying what I found to a problem I was actually trying to solve.
+- **Developing an appreciation for status typing.** Having learned JavaScript first (I know, I know. Don't come for me, please), I was use to letting my variables run around barefoot, being whatever they felt like being in the moment. This project made me more deliberate about types and helped me appreciate how much I could catch before even running code.
+
+One to thing to note: I didn't use Git when I built this project, so the initial commit contains the whole thing.
+
 ## What you need
 
 - A Java Development Kit (JDK), with both `java` and `javac` available in your terminal. The code uses Java 10 features; compilation has been checked with JDK 25.
