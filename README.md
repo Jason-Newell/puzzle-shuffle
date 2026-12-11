@@ -5,8 +5,8 @@ Puzzle Shuffle is a sliding tile puzzle game. It was my first Java project of an
 **Some takeaways**
 I'm going off memory here, but here are some concepts/practices I think really stuck after this project:
 - **Learning to create my own components.**  Changing an image's opacity sounded simple, especially coming from JavaScript.  Figuring it out in Swing led me to write a custom image component (my first!).  That's when I first felt like Java was allowing me to "peek under the hood" and my mind opened up to the possibilites.
-- **Getting comfortable with the Java documentation.**  I spent less time searching Stack Overflow (does anyone still remember it?) and more time in the Oracle Java Documentation.  I became better at reading it, understanding how the pieces fit together, and applying what I found to a problem I was actually trying to solve.
-- **Developing an appreciation for status typing.** Having learned JavaScript first (I know, I know. Don't come for me, please), I was use to letting my variables run around barefoot, being whatever they felt like being in the moment. This project made me more deliberate about types and helped me appreciate how much I could catch before even running code.
+- **Getting comfortable with the Java documentation.**  I spent less time searching Stack Overflow (does anyone still remember it?) and more time in the Oracle Java Documentation. I learned to navigate it better, connect the concepts, and apply what I found to real problems I was trying to solve.
+- **Developing an appreciation for static typing.** Having learned JavaScript first (I know, I know. Don't come for me, please), I was use to letting my variables run around barefoot, being whatever they felt like being in the moment. This project made me more deliberate about types and helped me appreciate how much I could catch before even running code.
 
 One to thing to note: I didn't use Git when I built this project, so the initial commit contains the whole thing.
 
