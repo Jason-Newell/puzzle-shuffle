@@ -2,6 +2,12 @@
 
 Puzzle Shuffle is a sliding tile puzzle game. It was my first Java project of any significance, built for a college course back in 2022.  It seems small now, but I remember being so proud of the work I put into it back then.  And rightfully so...  building it pushed my understanding of Java well beyond what we'd covered in the course.  For that, it will always have a special place in my heart.
 
+| | |
+| :---: | :---: |
+| ![puzzle-shuffle-ss-car-3x3-shuffled](https://github.com/user-attachments/assets/889ce12c-ac9f-4768-a8ee-9ba23572cf7d)<br>Car - 3 x 3 grid, shuffled | ![puzzle-shuffle-ss-car-3x3-solution](https://github.com/user-attachments/assets/64ed200f-b9f4-4bc2-a980-207d71e1d558)<br>Car - 3 x 3 grid, solution |
+| ![puzzle-shuffle-ss-earth-5x5-shuffled](https://github.com/user-attachments/assets/3f0629fd-41d9-4764-9fe1-dec496c63308)<br>Earth - 5 x 5 grid, shuffled | ![puzzle-shuffle-ss-earth-5x5-solution](https://github.com/user-attachments/assets/c459adbb-65e0-450c-8b18-8a63a8f9a16c)<br>Earth - 5 x 5 grid, solution |
+
+
 **Some takeaways**
 I'm going off memory here, but here are some concepts/practices I think really stuck after this project:
 - **Learning to create my own components.**  Changing an image's opacity sounded simple, especially coming from JavaScript.  Figuring it out in Swing led me to write a custom image component (my first!).  That's when I first felt like Java was allowing me to "peek under the hood" and my mind opened up to the possibilites.
